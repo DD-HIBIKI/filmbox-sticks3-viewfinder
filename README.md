@@ -2,7 +2,9 @@
 
 专为 **M5StickS3 (SKU: K150)** 打造的开源公开发布版取景器固件，无需外接摇杆 HAT、无需家庭 Wi-Fi、无需电脑配置：**双机一键无线配对后，开机即直连 Cardputer Zero FilmBox**（15 fps、ROM 硬件加速 TJpgDec + SPI DMA 双缓冲）。
 
-> 完整架构、安全协议、水平仪标定、OTA 与排查手册见：[`docs/STICKS3-VIEWFINDER.md`](../docs/STICKS3-VIEWFINDER.md)
+> **主项目**：[FilmBox — Cardputer Zero 胶片相机](https://github.com/DD-HIBIKI/filmbox)（相机端应用、配对工具、完整文档与 3D 打印底座都在那边）。
+>
+> 完整架构、安全协议、水平仪标定、OTA 与排查手册见：[`docs/STICKS3-VIEWFINDER.md`](https://github.com/DD-HIBIKI/filmbox/blob/main/docs/STICKS3-VIEWFINDER.md)
 
 ## 按键说明（仅用板载两颗按键）
 
@@ -15,6 +17,13 @@
 | **电源键** | 长按（硬件 PMIC） | 开关机 |
 
 > 离电且连续 2 分钟 `NO SIGNAL` 自动调暗背光省电；连续 10 分钟无信号且未插 USB 充电时自动关机。
+
+
+## M5Burner 一键安装
+
+在 **M5Burner**（桌面端或 <https://burner.m5stack.com>）里搜索 **`FilmBox StickS3 Viewfinder`**，设备选择 **StickS3**，点 Burn 即可（内含 bootloader + 分区表 + 应用，无需任何配置）。
+
+也可以直接从 [Releases](../../releases) 或 [主项目 Release](https://github.com/DD-HIBIKI/filmbox/releases/tag/sticks3-viewfinder-v1.0.0) 下载整片镜像用 esptool 烧录。
 
 ## 首次双机无线配对（无需电脑、无需手机）
 
@@ -42,7 +51,7 @@ pio run -e usb -t upload
 - `VF PAIR` / `VF UNPAIR` — 串口触发配对或清除当前配对
 - `VF LEVEL ON|OFF|CAL` / `VF LEVEL AXES -y,+z,-x` — 水平仪开关、一键归零与自定义轴映射
 - `VF BRIGHT <15..255>` / `VF FPS <1..25>` / `VF CLEAN ON|OFF` — 亮度、帧率与纯净视图
-- `VF DIRECT <ssid> <psk>` — 仍保留串口手动写入兼容 [`tools/direct/pair.py`](../tools/direct/pair.py)
+- `VF DIRECT <ssid> <psk>` — 仍保留串口手动写入兼容 [`tools/direct/pair.py`](https://github.com/DD-HIBIKI/filmbox/blob/main/tools/direct/pair.py)
 
 ## 预编译固件 / Prebuilt firmware
 

@@ -1,0 +1,21 @@
+{
+  "name": "FilmBox StickS3 Viewfinder",
+  "description": "Standalone wireless waist-level viewfinder firmware for Cardputer Zero FilmBox cameras. No external Joystick HAT, no home Wi-Fi and no PC setup: pair once with the camera over a temporary X25519 encrypted hotspot (4-digit confirmation code), then boot straight into a 15 fps 135x240 live MJPEG viewfinder. KEY1 = remote shutter with quick review, KEY2 = multi-axis electronic level (landscape / +/-90 deg portrait / overhead bullseye), hold KEY2 = clean view, KEY1+KEY2 = re-pair. Shows camera telemetry and battery OSD, auto-dims and powers off on prolonged NO SIGNAL.",
+  "keywords": "StickS3, FilmBox, viewfinder, camera, MJPEG, Cardputer Zero, live view, remote shutter, electronic level",
+  "author": "DD-HIBIKI",
+  "repository": "https://github.com/DD-HIBIKI/filmbox-sticks3-viewfinder",
+  "cover": "images/cover.png",
+  "images": [
+    "images/cover.png",
+    "images/screen.png"
+  ],
+  "firmware_category": {
+    "path": "firmware",
+    "device": [
+      "StickS3"
+    ],
+    "default_baud": 921600
+  },
+  "version": "1.0.0",
+  "framework": "Arduino IDE"
+}
