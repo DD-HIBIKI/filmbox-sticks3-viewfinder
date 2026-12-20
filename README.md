@@ -2,7 +2,7 @@
 
 专为 **M5StickS3 (SKU: K150)** 打造的开源公开发布版取景器固件，无需外接摇杆 HAT、无需家庭 Wi-Fi、无需电脑配置：**双机一键无线配对后，开机即直连 Cardputer Zero FilmBox**（15 fps、ROM 硬件加速 TJpgDec + SPI DMA 双缓冲）。
 
-> **主项目**：[FilmBox — Cardputer Zero 胶片相机](https://github.com/DD-HIBIKI/filmbox)（相机端应用、配对工具、完整文档与 3D 打印底座都在那边）。
+> **主项目**：[FilmBox — Cardputer Zero 胶片相机](https://github.com/DD-HIBIKI/filmbox)（相机端应用、配对工具、完整文档与 [3D 打印底座](https://github.com/DD-HIBIKI/filmbox/tree/main/hardware) 都在那边）。
 >
 > 完整架构、安全协议、水平仪标定、OTA 与排查手册见：[`docs/STICKS3-VIEWFINDER.md`](https://github.com/DD-HIBIKI/filmbox/blob/main/docs/STICKS3-VIEWFINDER.md)
 
